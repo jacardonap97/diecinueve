@@ -33,7 +33,7 @@
         </div>
 
         <!-- NavBar -->
-        <nav class="bg-(--bg-main) border-b border-(--border-subtle)">
+        <nav class="bg-(--bg-main) border-b border-(--border-subtle)"> 
 
             <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
 
@@ -51,8 +51,21 @@
                     <input type="search" placeholder="Buscar" class="hidden sm:block bg-(--bg-surface) border border-(--border-subtle) rounded-full px-4 py-1.5 text-sm text-(--text-primary) placeholder:text-(--text-muted) focus:outline-none focus:border-(--border-focus)">
     
                     <a href="" class="inline-flex items-center gap-2 bg-(--whatsapp-green) hover:bg-(--whatsapp-hover) text-[#0f2013] font-semibold text-sm px-4 py-2 rounded-full transition-colors"><i class="bi bi-whatsapp"></i>Pedir por Whatsapp</a>
-    
+
+                    <button type="button" id="btn-menu-movil" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg text-(--text-primary) hover:bg-(--bg-surface-subtle) transition-colors"><i class="bi bi-list text-2xl"></i></button>
+                    
                 </div>
+            </div>
+
+            <!-- Panel deswplegable menú móvil -->
+            <div id="menu-movil" class="hidden md:hidden border-t border-(--border-subtle) bg-(--bg-main) px-4 py-4">
+
+                <ul class="flex flex-col gap-3 text-sm text-(--text-secondary)">
+                    <li><a href="#inicio" class="block py-1 hover:text-(--text-primary)">Inicio</a></li>
+                    <li><a href="#catalogo" class="block py-1 hover:text-(--text-primary)">Catálogo</a></li>
+                    <li><a href="#contacto" class="block py-1 hover:text-(--text-primary)">Contacto</a></li>
+                    <li><a href="#comocomprar" class="block py-1 hover:text-(--text-primary)">Comprar</a></li>
+                </ul>
 
             </div>
 
@@ -359,5 +372,9 @@
 
     <a href="#" aria-label="Chatear con Diecinueve por WhatsApp" target="_blank" rel="noopener noreferrer">Escribenos</a>
 
+
+
+
+    <script src="./js/app.js"></script>
 </body>
 </html>
