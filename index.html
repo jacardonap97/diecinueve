@@ -27,8 +27,8 @@
 
         <!-- Top bar -->
         <div class="bg-(--bg-topbar) text-(--text-on-dark) text-center text-xs tracking-wider py-2 px-4">
-            <div>
-                ENVÍOS A TODO EL PAÍS | DROP 01 DISPONIBLE | ATENCIÓN PERSONALIZADA POR WHATSAPP
+            <div><i class="bi bi-truck text-green-300"></i>
+                ENVÍOS A TODO EL PAÍS PAIS • DROP 01 DISPONIBLE • ATENCIÓN PERSONALIZADA POR WHATSAPP
             </div>
         </div>
 
@@ -55,7 +55,6 @@
                 </div>
 
             </div>
-    
 
         </nav>
 
@@ -63,29 +62,37 @@
 
     <main>
 
-        <section id="inicio">
+        <section id="inicio" class="max-w-7xl mx-auto px-4 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-12">
 
             <div>
-                <h1>Diecinueve</h1>
+                <!-- Texto de inicio -->
+                <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl leading-tight text-(--text-primary) mb-4">Diecinueve</h1>
 
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam impedit eius dignissimos ipsa ipsum dolore praesentium. Autem fugit mollitia nisi.</p>
+                <p class="text-(--text-secondary) text-base sm:text-lg leading-relaxed mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam impedit eius dignissimos ipsa ipsum dolore praesentium. Autem fugit mollitia nisi.</p>
 
-                <a href="#catalogo">VER CATÁLOGO COMPLETO</a>
-                <a href="">ESCRIBIR A WHATSAPP</a>
+                <!-- Botones de inicio -->
+                <div class="flex flex-wrap items-center gap-3 mb-8">
 
-                <ul>
-                    <li>Envíos a todo el país</li>
-                    <li>Garantía de talla exacta</li>
-                    <li>100% Fibras Sostenibles</li>
+                    <a href="#catalogo" class="inline-flex items-center justify-center bg-(--text-primary) text-(--text-on-dark) font-semibold text-sm px-6 py-3 rounded-lg hover:opacity-90 transition-opacity">VER CATÁLOGO COMPLETO</a>
+
+                    <a href="" class="inline-flex items-center justify-center gap-2 bg-(--whatsapp-green) hover:bg-(--whatsapp-hover) text-[#0f2013] font-semibold text-sm px-6 py-3 rounded-lg transition-colors"><i class="bi bi-whatsapp"></i>ESCRIBIR A WHATSAPP</a>
+
+                </div>
+
+                <!-- Lista de garantías -->
+                <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-(--text-primary)">
+                    <li><i class="bi bi-truck mr-2"></i>Envíos a todo el país</li>
+                    <li><i class="bi bi-patch-check mr-2"></i>Garantía de talla exacta</li>
                 </ul>
 
             </div>
             
-            <div>
+            <div class="relative rounded-2xl overflow-hidden bg-(--bg-surface-subtle) border border-(--border-subtle) aspect-4/5">
 
-                <img src="" alt="">
-                <div>
-                    <p>Archivo colección</p>
+                <img src="" alt="" class="w-full h-full object-cover">
+
+                <div class="absolute bottom-4 left-4 bg-(--bg-surface) border border-(--border-subtle) text-(--text-primary) text-xs font-medium px-3.5 py-2 rounded-lg shadow-sm">
+                    <span>Archivo colección</span>
                 </div>
 
             </div>
