@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  /* Fondos y Superficies */
+  --bg-main: #fcf9f2;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f6f3ec;
+  --bg-banner: #eaefe9;
+  --bg-topbar: #2b382a;
+
+  /* Bordes */
+  --border-subtle: #e6e3db;
+  --border-focus: #2b382a;
+  --border-banner: #c4d6c2;
+
+  /* Tipografía y Textos */
+  --text-primary: #1c1e1b;
+  --text-secondary: #64665e;
+  --text-muted: #91938b;
+  --text-on-dark: #fcf9f2;
+
+  /* Acentos de Conversión y Marca */
+  --whatsapp-green: #25d366;
+  --whatsapp-hover: #1ea952;
+  --accent-terracotta: #c85a32;
+  --brand-olive: #2b382a;
+
+  /* Tipografía */
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
